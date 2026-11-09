@@ -2,7 +2,7 @@
 
 Last updated 
 
-- 23-10-2026
+- 09-11-2026
 
 A production-style machine learning backend system that predicts house prices using a PyTorch neural network trained on the Ames Housing dataset and served through a secure FastAPI API with JWT authentication
 
